@@ -4,3 +4,4 @@ mrjob
 requests
 numpy
 pandas
+matplotlib
